@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Task Manager</title>
+  <link rel="stylesheet" href="5.css">
+</head>
+<body>
+  <div class="container">
+    <div class="task-box">
+      <h2>To-Do Task Manager</h2>
+      <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button id="addTask">Add Task</button>
+      </div>
+      <div class="buttons">
+        <button id="markAllDone">Mark All as Done</button>
+        <button id="clearCompleted">Clear Completed</button>
+      </div>
+
+      <table id="taskTable">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Task</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Tasks will be added here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="act.5.js"></script>
+</body>
+</html>
